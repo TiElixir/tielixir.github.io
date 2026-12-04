@@ -920,6 +920,205 @@ a, button, .interactive {
     image-rendering: pixelated;
 }
 
+.inventory-icon {
+    width: 32px;
+    height: 32px;
+    display: block;
+    image-rendering: pixelated;
+}
+
+.harvest-panel {
+    padding: 26px;
+    position: relative;
+}
+
+.harvest-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.harvest-title {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.9rem;
+    color: var(--text-dark);
+}
+
+.harvest-link {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.6rem;
+    text-decoration: none;
+    color: var(--text-light);
+    background-color: var(--wood-medium);
+    border: 3px solid var(--wood-dark);
+    box-shadow: inset -2px -2px 0 #5d3a1a, inset 2px 2px 0 var(--wood-light);
+    padding: 10px 12px;
+}
+
+.harvest-link:active {
+    box-shadow: inset 2px 2px 0 #5d3a1a, inset -2px -2px 0 var(--wood-light);
+}
+
+.harvest-frame {
+    background:
+        linear-gradient(to bottom, #e8f5dd 0%, #d3eec2 100%);
+    border: 6px solid var(--wood-dark);
+    box-shadow:
+        inset 4px 4px 0 #f8ffe8,
+        inset -4px -4px 0 #aac488,
+        0 8px 16px rgba(0,0,0,0.28);
+    padding: 18px;
+    overflow-x: auto;
+}
+
+.harvest-summary,
+.harvest-legend {
+    min-width: 720px;
+}
+
+.harvest-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 14px;
+    color: var(--text-dark);
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.58rem;
+}
+
+.harvest-months {
+    min-width: 720px;
+    display: grid;
+    grid-template-columns: 36px repeat(53, 12px);
+    gap: 4px;
+    align-items: end;
+    margin-bottom: 8px;
+    color: #6c5a3a;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.43rem;
+    line-height: 1;
+}
+
+.harvest-months span:first-child {
+    grid-column: 2;
+}
+
+.harvest-grid-wrap {
+    min-width: 720px;
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 10px;
+    align-items: start;
+}
+
+.harvest-days {
+    display: grid;
+    grid-template-rows: repeat(7, 12px);
+    gap: 4px;
+    padding-top: 16px;
+    color: #6c5a3a;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.42rem;
+    line-height: 1;
+}
+
+.harvest-days span {
+    align-self: center;
+}
+
+.harvest-days span:nth-child(1) { grid-row: 2; }
+.harvest-days span:nth-child(2) { grid-row: 4; }
+.harvest-days span:nth-child(3) { grid-row: 6; }
+
+.harvest-grid-shell {
+    padding: 8px 10px 10px;
+    background: rgba(255, 248, 223, 0.52);
+    border: 3px solid rgba(93, 58, 26, 0.34);
+    box-shadow: inset 2px 2px 0 rgba(255,255,255,0.45);
+}
+
+.harvest-grid {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-rows: repeat(7, 12px);
+    grid-auto-columns: 12px;
+    gap: 4px;
+}
+
+.harvest-cell,
+.harvest-level {
+    width: 12px;
+    height: 12px;
+    border: 1px solid rgba(78, 53, 22, 0.24);
+    box-shadow: inset 1px 1px 0 rgba(255,255,255,0.18);
+}
+
+.harvest-cell {
+    appearance: none;
+    padding: 0;
+    background: #edf3d7;
+    cursor: inherit;
+}
+
+.harvest-cell:hover,
+.harvest-cell:focus-visible {
+    transform: translateY(-1px);
+    outline: 2px solid #7b4f20;
+    outline-offset: 1px;
+}
+
+.harvest-cell.level-0,
+.harvest-level.level-0 { background: #edf3d7; }
+.harvest-cell.level-1,
+.harvest-level.level-1 { background: #d8e8a8; }
+.harvest-cell.level-2,
+.harvest-level.level-2 { background: #abd470; }
+.harvest-cell.level-3,
+.harvest-level.level-3 { background: #6fb14d; }
+.harvest-cell.level-4,
+.harvest-level.level-4 { background: #356d2b; }
+
+.harvest-legend {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 12px;
+    color: #6c5a3a;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.44rem;
+}
+
+.harvest-legend-scale {
+    display: flex;
+    gap: 4px;
+}
+
+.harvest-tooltip {
+    position: absolute;
+    z-index: 2100;
+    display: none;
+    pointer-events: none;
+    max-width: 240px;
+    background: var(--dialog-bg);
+    color: var(--text-dark);
+    border: 3px solid var(--wood-dark);
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.35), inset -2px -2px 0 #d4a96a;
+    padding: 10px 12px;
+    font-size: 0.95rem;
+}
+
+.harvest-tooltip strong {
+    display: block;
+    margin-bottom: 4px;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 0.58rem;
+}
+
 /* INVENTORY TOOLTIP */
 .inventory-tooltip {
     position: absolute;
@@ -1356,6 +1555,31 @@ footer {
     }
     .main-content {
         margin-top: 80px;
+    }
+    .harvest-panel {
+        padding: 18px;
+    }
+    .harvest-title {
+        font-size: 0.75rem;
+    }
+    .harvest-link {
+        font-size: 0.55rem;
+        padding: 8px 10px;
+    }
+    .harvest-frame {
+        padding: 12px;
+    }
+    .harvest-summary,
+    .harvest-legend,
+    .harvest-months,
+    .harvest-grid-wrap {
+        min-width: 640px;
+    }
+    .harvest-months {
+        font-size: 0.38rem;
+    }
+    .harvest-days {
+        font-size: 0.38rem;
     }
     .inventory-grid {
         grid-template-columns: repeat(4, 1fr);

@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yashvardhan Rai - Stardew Valley Portfolio</title>
     <!-- Content Security Policy for secure script/style execution and fonts loading -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self'; img-src 'self' data:; connect-src 'self' https://codeforces.com https://leetcode-stats-api.herokuapp.com https://codechef-api.vercel.app https://codechef-api.onrender.com;">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self'; img-src 'self' data:; connect-src 'self' https://codeforces.com https://leetcode-stats-api.herokuapp.com https://codechef-api.vercel.app https://codechef-api.onrender.com https://github-contributions-api.jogruber.de;">
 
     <!-- Google Fonts: Press Start 2P for headers/labels, VT323 for dialog and diary entries -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -320,6 +320,50 @@
                 <div class="inventory-grid" id="inventory-grid-container">
                     <!-- Inventory slots populated dynamically by JS -->
                 </div>
+            </section>
+
+            <div class="wood-divider scroll-pop">
+                <div class="wood-sign">GIT HARVEST</div>
+            </div>
+
+            <section id="git-harvest" class="sdv-panel harvest-panel">
+                <div class="harvest-header">
+                    <h3 class="harvest-title">GitHub Contribution Field</h3>
+                    <a href="https://github.com/TiElixir" target="_blank" class="harvest-link interactive">VIEW PROFILE</a>
+                </div>
+                <div class="harvest-frame">
+                    <div class="harvest-summary">
+                        <span id="harvest-total">Loading field data...</span>
+                        <span id="harvest-streak">Checking streak...</span>
+                    </div>
+                    <div class="harvest-months" id="harvest-months" aria-hidden="true"></div>
+                    <div class="harvest-grid-wrap">
+                        <div class="harvest-days" aria-hidden="true">
+                            <span>Mon</span>
+                            <span>Wed</span>
+                            <span>Fri</span>
+                        </div>
+                        <div class="harvest-grid-shell">
+                            <div
+                                class="harvest-grid"
+                                id="harvest-grid"
+                                role="img"
+                                aria-label="GitHub contribution heatmap for TiElixir"></div>
+                        </div>
+                    </div>
+                    <div class="harvest-legend" aria-hidden="true">
+                        <span>Less</span>
+                        <div class="harvest-legend-scale">
+                            <span class="harvest-level level-0"></span>
+                            <span class="harvest-level level-1"></span>
+                            <span class="harvest-level level-2"></span>
+                            <span class="harvest-level level-3"></span>
+                            <span class="harvest-level level-4"></span>
+                        </div>
+                        <span>More</span>
+                    </div>
+                </div>
+                <div class="harvest-tooltip" id="harvest-tooltip" aria-hidden="true"></div>
             </section>
 
             <!-- SIGNPOST FOR JOURNAL -->

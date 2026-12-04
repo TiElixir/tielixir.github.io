@@ -59,17 +59,17 @@ const projectsData = [
 ];
 
 const skillsData = [
-    { name: "Python", level: "Level 10", desc: "A sleek programming serpent. Vital for ML research and backend server systems.", icon: `<svg viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="3" fill="%23306998" rx="1"/><rect x="8" y="5" width="3" height="4" fill="%23306998"/><rect x="5" y="7" width="4" height="2" fill="%23306998"/><rect x="5" y="9" width="3" height="4" fill="%23ffd43b" rx="1"/><rect x="8" y="7" width="3" height="2" fill="%23ffd43b"/><rect x="5" y="11" width="6" height="3" fill="%23ffd43b" rx="1"/><rect x="6" y="3" width="1" height="1" fill="%23ffffff"/><rect x="9" y="12" width="1" height="1" fill="%23ffffff"/></svg>` },
-    { name: "JavaScript", level: "Level 9", desc: "Cozy interactive scripting core. Animates NPCs, menus, and interfaces on the client side.", icon: `<svg viewBox="0 0 16 16"><rect x="1" y="1" width="14" height="14" fill="%23f7df1e" rx="1"/><rect x="5" y="10" width="3" height="1" fill="%23000000"/><rect x="7" y="6" width="1" height="5" fill="%23000000"/><rect x="9" y="6" width="3" height="1" fill="%23000000"/><rect x="9" y="7" width="1" height="1" fill="%23000000"/><rect x="9" y="8" width="3" height="1" fill="%23000000"/><rect x="11" y="9" width="1" height="1" fill="%23000000"/><rect x="9" y="10" width="3" height="1" fill="%23000000"/></svg>` },
-    { name: "React", level: "Level 9", desc: "A glowing blue matrix crystal. Assembles interface elements recursively and dynamically.", icon: `<svg viewBox="0 0 16 16"><rect x="7" y="7" width="2" height="2" fill="%2300d8ff"/><path d="M7 2h2v1H7zm4 1h1v1h-1zm2 2h1v1h-1zm1 3v2h-1V8zm-1 3h-1v-1h1zm-2 2h-2v-1h2zm-4-1H5v-1H4zm-2-2H1V8h1zm1-3h1v1H3zm2-2h2v1H5z" fill="%2300d8ff"/><path d="M3 5h1v1H3zm8 6h1v1h-1zm-8 4v-1h1v1zm8-10V3h1v1z" fill="%2300d8ff" opacity="0.7"/></svg>` },
-    { name: "Node.js", level: "Level 8", desc: "A fresh green sapling. Establishes robust, asynchronous server structures.", icon: `<svg viewBox="0 0 16 16"><path d="M8 1c-4 0-6 4-6 8s2 6 6 6 6-2 6-6-2-8-6-8zm0 12c-2.5 0-4-1.5-4-4 0-1.5 1-3 3-4V9h2V5c2 1 3 2.5 3 4 0 2.5-1.5 4-4 4z" fill="%23339933"/><rect x="7" y="2" width="2" height="11" fill="%2366cc33" opacity="0.6"/></svg>` },
-    { name: "Express.js", level: "Level 8", desc: "A rapid routing conduit. Fast HTTP pipelines for clean API distribution.", icon: `<svg viewBox="0 0 16 16"><rect x="1" y="2" width="14" height="12" fill="%23353535" rx="1"/><rect x="3" y="4" width="4" height="8" fill="%23ffffff"/><rect x="4" y="5" width="3" height="2" fill="%23353535"/><rect x="4" y="8" width="3" height="2" fill="%23353535"/><path d="M9 4h2l2 4 2-4h2v2l-2 3 2 3v2h-2l-2-4-2 4H9v-2l2-3-2-3V4z" fill="%23ffffff"/></svg>` },
-    { name: "MongoDB", level: "Level 8", desc: "A dense earthen crystal. Stores collections of items safely across time.", icon: `<svg viewBox="0 0 16 16"><path d="M8 1C6 3 4 6 4 9c0 2.2 1.8 4 4 6 2.2-2 4-3.8 4-6 0-3-2-6-4-8z" fill="%2347a248"/><path d="M8 2c-1 1.5-2 3.5-2 6 0 1.5 1 2.8 2 4V2z" fill="%23589636"/><rect x="7" y="14" width="2" height="2" fill="%233f2a14"/></svg>` },
-    { name: "Tailwind CSS", level: "Level 9", desc: "A woven fabric of utility layout parameters. Speeds up style crafting.", icon: `<svg viewBox="0 0 16 16"><path d="M8 3c-1.5 0-2.5 1-3.5 2.5C5.5 4 6.5 3.5 8 3.5c1.5 0 2.5.5 3.5 1.5C10.5 4 9.5 3 8 3zm-4 4.5c-1.5 0-2.5 1-3.5 2.5C1.5 8.5 2.5 8 4 8c1.5 0 2.5.5 3.5 1.5C6.5 8.5 5.5 7.5 4 7.5z" fill="%2338bdf8"/><path d="M8 8.5c-1.5 0-2.5 1-3.5 2.5C5.5 9.5 6.5 9 8 9c1.5 0 2.5.5 3.5 1.5C10.5 9.5 9.5 8.5 8 8.5zm4-4.5c-1.5 0-2.5 1-3.5 2.5C9.5 5 10.5 4.5 12 4.5c1.5 0 2.5.5 3.5 1.5C14.5 5 13.5 4 12 4z" fill="%230ea5e9"/></svg>` },
-    { name: "PyTorch", level: "Level 8", desc: "A warm, volcanic fire crystal. Ignites machine learning networks and models.", icon: `<svg viewBox="0 0 16 16"><path d="M8 2c-3.3 0-6 2.7-6 6s2.7 6 6 6 6-2.7 6-6-2.7-6-6-6zm0 10c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4z" fill="%23ee4c2c"/><path d="M4 8l4-4 4 4-4 4z" fill="%23ff7f50"/></svg>` },
-    { name: "FastAPI", level: "Level 8", desc: "A glowing lightning elixir. Boosts API request execution speed tremendously.", icon: `<svg viewBox="0 0 16 16"><path d="M9 1H4v7h3v7l5-8H9V1z" fill="%23009688"/><path d="M8 2H5v5h3v5l3-6H8V2z" fill="%2300dec9"/></svg>` },
-    { name: "Next.js", level: "Level 8", desc: "A shiny obsidian fragment. Enables server-side rendering for complex client farms.", icon: `<svg viewBox="0 0 16 16"><path d="M8 1c-3.9 0-7 3.1-7 7s3.1 7 7 7 7-3.1 7-7-3.1-7-7-7zm0 12c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5z" fill="%23000000"/><path d="M5 11V5h1.5l3.5 4.5V5h1v6h-1.5L5.5 6.5V11H5z" fill="%23000000"/></svg>` },
-    { name: "Firebase", level: "Level 8", desc: "A magic fire chalice. Synchronizes cloud logs, databases, and OAuth tokens instantly.", icon: `<svg viewBox="0 0 16 16"><path d="M2 13l6-11 3 2.5L2 13z" fill="%23ffa000"/><path d="M8 2l4 11-1.5 1-6.5-12z" fill="%23f57c00"/><path d="M8 5.5L14 13l-6-11z" fill="%23ffca28"/></svg>` }
+    { name: "Python", level: "Level 10", desc: "A sleek programming serpent. Vital for ML research and backend server systems.", iconPath: "assets/skills/python.svg" },
+    { name: "JavaScript", level: "Level 9", desc: "Cozy interactive scripting core. Animates NPCs, menus, and interfaces on the client side.", iconPath: "assets/skills/javascript.svg" },
+    { name: "React", level: "Level 9", desc: "A glowing blue matrix crystal. Assembles interface elements recursively and dynamically.", iconPath: "assets/skills/react.svg" },
+    { name: "Node.js", level: "Level 8", desc: "A fresh green sapling. Establishes robust, asynchronous server structures.", iconPath: "assets/skills/nodejs.svg" },
+    { name: "Express.js", level: "Level 8", desc: "A rapid routing conduit. Fast HTTP pipelines for clean API distribution.", iconPath: "assets/skills/express.svg" },
+    { name: "MongoDB", level: "Level 8", desc: "A dense earthen crystal. Stores collections of items safely across time.", iconPath: "assets/skills/mongodb.svg" },
+    { name: "Tailwind CSS", level: "Level 9", desc: "A woven fabric of utility layout parameters. Speeds up style crafting.", iconPath: "assets/skills/tailwind.svg" },
+    { name: "PyTorch", level: "Level 8", desc: "A warm, volcanic fire crystal. Ignites machine learning networks and models.", iconPath: "assets/skills/pytorch.svg" },
+    { name: "FastAPI", level: "Level 8", desc: "A glowing lightning elixir. Boosts API request execution speed tremendously.", iconPath: "assets/skills/fastapi.svg" },
+    { name: "Next.js", level: "Level 8", desc: "A shiny obsidian fragment. Enables server-side rendering for complex client farms.", iconPath: "assets/skills/nextjs.svg" },
+    { name: "Firebase", level: "Level 8", desc: "A magic fire chalice. Synchronizes cloud logs, databases, and OAuth tokens instantly.", iconPath: "assets/skills/firebase.svg" }
 ];
 
 // 2. WEB AUDIO API SYNTHESIZER & SOUND EFFECTS
@@ -221,7 +221,11 @@ document.getElementById('music-toggle').addEventListener('click', () => {
 // Safe DOM Parser for SVGs to comply with XSS guidelines (no innerHTML assignment)
 function appendSafeSVG(parent, svgString) {
     const parser = new DOMParser();
-    const doc = parser.parseFromString(svgString, 'image/svg+xml');
+    let normalizedSvg = svgString.includes('%23') ? decodeURIComponent(svgString) : svgString;
+    if (normalizedSvg.startsWith('<svg') && !normalizedSvg.includes('xmlns=')) {
+        normalizedSvg = normalizedSvg.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"');
+    }
+    const doc = parser.parseFromString(normalizedSvg, 'image/svg+xml');
     const svgElement = doc.documentElement;
     // Clean/remove dangerous script nodes inside SVG if any
     const scripts = svgElement.getElementsByTagName('script');
@@ -443,7 +447,11 @@ function renderSkillsInventory() {
         
         if (i < skillsData.length) {
             const skill = skillsData[i];
-            appendSafeSVG(slot, skill.icon);
+            const iconImg = document.createElement('img');
+            iconImg.src = skill.iconPath;
+            iconImg.alt = `${skill.name} icon`;
+            iconImg.className = 'inventory-icon';
+            slot.appendChild(iconImg);
             slot.classList.add('interactive');
             
             // Attach hover tooltips
@@ -493,6 +501,227 @@ function moveTooltip(e) {
 
 function hideTooltip() {
     tooltipEl.style.display = 'none';
+}
+
+// GitHub contribution field
+const harvestGrid = document.getElementById('harvest-grid');
+const harvestMonths = document.getElementById('harvest-months');
+const harvestTotal = document.getElementById('harvest-total');
+const harvestStreak = document.getElementById('harvest-streak');
+const harvestTooltip = document.getElementById('harvest-tooltip');
+
+function formatHarvestDate(dateString) {
+    const date = new Date(`${dateString}T00:00:00`);
+    return date.toLocaleDateString('en-US', {
+        month: 'short',
+        day: 'numeric',
+        year: 'numeric'
+    });
+}
+
+function getHarvestLevel(count, maxCount) {
+    if (count <= 0 || maxCount <= 0) return 0;
+    const ratio = count / maxCount;
+    if (ratio >= 0.75) return 4;
+    if (ratio >= 0.5) return 3;
+    if (ratio >= 0.25) return 2;
+    return 1;
+}
+
+function getContributionStreaks(contributions) {
+    let longest = 0;
+    let current = 0;
+    let running = 0;
+
+    contributions.forEach(entry => {
+        if (entry.count > 0) {
+            running += 1;
+            longest = Math.max(longest, running);
+        } else {
+            running = 0;
+        }
+    });
+
+    for (let index = contributions.length - 1; index >= 0; index--) {
+        if (contributions[index].count > 0) {
+            current += 1;
+        } else {
+            break;
+        }
+    }
+
+    return { longest, current };
+}
+
+function moveHarvestTooltip(event) {
+    if (!harvestTooltip || harvestTooltip.style.display !== 'block') return;
+
+    const x = event.clientX + 16;
+    const y = event.clientY + 18;
+    const tooltipWidth = harvestTooltip.offsetWidth;
+    const tooltipHeight = harvestTooltip.offsetHeight;
+
+    let finalX = x;
+    let finalY = y;
+
+    if (finalX + tooltipWidth > window.innerWidth - 12) {
+        finalX = event.clientX - tooltipWidth - 16;
+    }
+    if (finalY + tooltipHeight > window.innerHeight - 12) {
+        finalY = event.clientY - tooltipHeight - 16;
+    }
+
+    harvestTooltip.style.left = `${finalX}px`;
+    harvestTooltip.style.top = `${finalY}px`;
+}
+
+function showHarvestTooltip(event, entry) {
+    if (!harvestTooltip) return;
+
+    const label = entry.count === 1 ? 'contribution' : 'contributions';
+    harvestTooltip.replaceChildren();
+
+    const title = document.createElement('strong');
+    title.textContent = `${entry.count} ${label}`;
+    harvestTooltip.appendChild(title);
+
+    const body = document.createElement('span');
+    body.textContent = formatHarvestDate(entry.date);
+    harvestTooltip.appendChild(body);
+
+    harvestTooltip.style.display = 'block';
+    moveHarvestTooltip(event);
+}
+
+function hideHarvestTooltip() {
+    if (!harvestTooltip) return;
+    harvestTooltip.style.display = 'none';
+}
+
+function createHarvestFallbackData() {
+    const today = new Date();
+    const contributions = [];
+
+    for (let offset = 364; offset >= 0; offset--) {
+        const date = new Date(today);
+        date.setDate(today.getDate() - offset);
+
+        const day = date.getDay();
+        const month = date.getMonth();
+        const base = (month % 4) + (day === 0 || day === 6 ? 0 : 1);
+        const seasonalBoost = ((date.getDate() + month) % 6 === 0) ? 3 : 0;
+        const count = (base + seasonalBoost) % 7;
+
+        contributions.push({
+            date: date.toISOString().slice(0, 10),
+            count,
+            level: 0
+        });
+    }
+
+    return contributions;
+}
+
+function renderHarvest(contributions, isFallback = false) {
+    if (!harvestGrid || !harvestMonths || !harvestTotal || !harvestStreak) return;
+
+    const normalized = contributions
+        .slice()
+        .sort((left, right) => left.date.localeCompare(right.date))
+        .slice(-371);
+
+    if (!normalized.length) return;
+
+    const firstDate = new Date(`${normalized[0].date}T00:00:00`);
+    const paddingStart = firstDate.getDay();
+    const padded = [];
+
+    for (let index = 0; index < paddingStart; index++) {
+        padded.push(null);
+    }
+    normalized.forEach(entry => padded.push(entry));
+    while (padded.length % 7 !== 0) {
+        padded.push(null);
+    }
+
+    const maxCount = normalized.reduce((max, entry) => Math.max(max, entry.count || 0), 0);
+    const total = normalized.reduce((sum, entry) => sum + (entry.count || 0), 0);
+    const streaks = getContributionStreaks(normalized);
+
+    harvestGrid.replaceChildren();
+    padded.forEach(entry => {
+        const cell = document.createElement('button');
+        cell.type = 'button';
+        cell.className = 'harvest-cell';
+
+        if (!entry) {
+            cell.classList.add('level-0');
+            cell.disabled = true;
+            cell.setAttribute('aria-hidden', 'true');
+        } else {
+            const level = getHarvestLevel(entry.count || 0, maxCount);
+            cell.classList.add(`level-${level}`);
+            cell.setAttribute('aria-label', `${entry.count} contributions on ${formatHarvestDate(entry.date)}`);
+            cell.addEventListener('mouseenter', event => showHarvestTooltip(event, entry));
+            cell.addEventListener('mousemove', moveHarvestTooltip);
+            cell.addEventListener('mouseleave', hideHarvestTooltip);
+            cell.addEventListener('focus', event => showHarvestTooltip(event, entry));
+            cell.addEventListener('blur', hideHarvestTooltip);
+        }
+
+        harvestGrid.appendChild(cell);
+    });
+
+    harvestMonths.replaceChildren();
+    const weekCount = padded.length / 7;
+    let lastMonthKey = '';
+
+    for (let weekIndex = 0; weekIndex < weekCount; weekIndex++) {
+        const weekEntries = padded.slice(weekIndex * 7, (weekIndex + 1) * 7).filter(Boolean);
+        const firstEntry = weekEntries[0];
+        if (!firstEntry) continue;
+
+        const date = new Date(`${firstEntry.date}T00:00:00`);
+        const monthKey = `${date.getFullYear()}-${date.getMonth()}`;
+
+        if (monthKey !== lastMonthKey) {
+            const label = document.createElement('span');
+            label.textContent = date.toLocaleDateString('en-US', { month: 'short' });
+            label.style.gridColumn = `${weekIndex + 2}`;
+            harvestMonths.appendChild(label);
+            lastMonthKey = monthKey;
+        }
+    }
+
+    harvestTotal.textContent = isFallback
+        ? `Field preview: ${total} sample commits`
+        : `${total} contributions in the last year`;
+    harvestStreak.textContent = `Current streak ${streaks.current}d · Best ${streaks.longest}d`;
+}
+
+function fetchGitHarvest() {
+    const configObj = typeof CONFIG !== 'undefined' ? CONFIG : {
+        profileUrls: { github: 'https://github.com/TiElixir' },
+        fallbacks: { github: { username: 'TiElixir' } }
+    };
+    const githubUser = (configObj.fallbacks.github && configObj.fallbacks.github.username) || 'TiElixir';
+    const fallbackData = createHarvestFallbackData();
+
+    renderHarvest(fallbackData, true);
+
+    fetch(`https://github-contributions-api.jogruber.de/v4/${githubUser}?y=last`)
+        .then(response => response.json())
+        .then(data => {
+            if (data && Array.isArray(data.contributions) && data.contributions.length > 0) {
+                renderHarvest(data.contributions, false);
+                return;
+            }
+
+            renderHarvest(fallbackData, true);
+        })
+        .catch(() => {
+            renderHarvest(fallbackData, true);
+        });
 }
 
 // 5. DIALOGUE SYSTEM (MODAL POPUPS)
@@ -791,6 +1020,7 @@ startBtn.addEventListener('click', () => {
 window.addEventListener('load', () => {
     // Setup complete
     fetchCodingProfileStats();
+    fetchGitHarvest();
 });
 
 // 14. DYNAMIC PROFILE RATINGS FETCH

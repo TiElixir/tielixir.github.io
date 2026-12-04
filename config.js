@@ -7,6 +7,7 @@ const CONFIG = {
     },
     // Profile links to redirect users on click
     profileUrls: {
+        github: "https://github.com/TiElixir",
         codeforces: "https://codeforces.com/profile/tielixir",
         leetcode: "https://leetcode.com/u/yashbos5620x/",
         codechef: "https://www.codechef.com/users/tielixir"
@@ -29,6 +30,9 @@ const CONFIG = {
             rating: 1301,
             stars: "1★",
             maxRating: 4000
+        },
+        github: {
+            username: "TiElixir"
         }
     }
 };
